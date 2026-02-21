@@ -1,0 +1,6 @@
+<resources>
+    <string name="app_name">ESP32DnDApp</string>
+    <string name="developed_by_gokulraj_s">Developed by Gokulraj S</string>
+    <string name="dnd_active_esp32_connected">DND Active — ESP32 Connected</string>
+    <string name="ok_keep_dnd_on">OK — Keep DND On</string>
+</resources>

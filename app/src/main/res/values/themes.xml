@@ -1,0 +1,33 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <style name="Theme.ESP32DnDApp" parent="Theme.AppCompat.DayNight.NoActionBar">
+        <!-- Primary colors -->
+        <item name="colorPrimary">@color/purple_500</item>
+        <item name="colorPrimaryDark">@color/purple_700</item>
+        <item name="colorAccent">@color/teal_200</item>
+
+        <!-- Status bar -->
+        <item name="android:statusBarColor">?attr/colorPrimaryDark</item>
+
+        <!-- Use system font -->
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="android:windowBackground">@color/white</item>
+
+        <!-- Buttons & text -->
+        <item name="android:buttonStyle">@style/RoundedButton</item>
+        <item name="android:textViewStyle">@style/BodyText</item>
+    </style>
+
+    <style name="RoundedButton" parent="Widget.AppCompat.Button.Colored">
+        <item name="android:backgroundTint">?attr/colorPrimary</item>
+        <item name="android:textColor">@android:color/white</item>
+        <item name="android:padding">12dp</item>
+        <item name="android:radius">16dp</item>
+    </style>
+
+    <style name="BodyText" parent="Widget.AppCompat.TextView">
+        <item name="android:textColor">@android:color/black</item>
+        <item name="android:textSize">16sp</item>
+    </style>
+
+</resources>
